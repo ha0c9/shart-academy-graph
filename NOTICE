@@ -1,0 +1,14 @@
+Third-party material in this repository
+=====================================
+
+The MITNC-1.0 license in LICENSE covers the original site code
+(index.html, css/, js/, tools/) and the original compilation structure.
+
+It does not relicense:
+
+- lib/leaflet and lib/markercluster, which keep the BSD-2-Clause and MIT
+  licenses shipped with those libraries.
+- Person photos and place images, mostly from Wikimedia Commons. Author
+  and license details are listed in each entry's sources.
+- Biographical facts and source excerpts compiled from Wikipedia, museums,
+  and published research. Those sources keep their own terms.

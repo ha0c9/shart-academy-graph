@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 # -*- coding: utf-8 -*-
 """生成 archive/ 资料归档：每位人物一份 Markdown，以及汇总的 people.jsonl / index.json。
 
