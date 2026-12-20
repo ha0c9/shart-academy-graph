@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 // 高德等国内底图使用 GCJ-02 坐标系，数据统一以 WGS-84 存储，切换底图时换算。
 (function () {
   var a = 6378245.0, ee = 0.00669342162296594323, PI = Math.PI;

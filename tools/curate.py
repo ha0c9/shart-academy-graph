@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 # -*- coding: utf-8 -*-
 """AI 策展：读取本项目资料，调用 OpenAI 兼容接口（DeepSeek 等）生成结构化策展方案。
 
